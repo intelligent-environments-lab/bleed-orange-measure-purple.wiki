@@ -1,7 +1,7 @@
 ## Datafile Download Guidelines
 * Each file will ideally contain a year's worth of data.
 
-* The highest resolution frequency will be utilized, and resampling will performed through in pandas dataframes### ## .
+* The highest resolution frequency will be utilized, and resampling will performed through in pandas dataframes.
 * Resources:
   * [TCEQ Yearly Summary Report](https://www.tceq.texas.gov/cgi-bin/compliance/monops/yearly_summary.pl)
   * [PurpleAir](https://www.purpleair.com/sensorlist?exclude=true&nwlat=30.291268505204116&selat=30.272526603783206&nwlng=-97.7717631299262&selng=-97.72423886855452)
