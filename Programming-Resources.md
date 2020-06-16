@@ -14,3 +14,9 @@
 
 ## Webscaping
 https://towardsdatascience.com/data-science-skills-web-scraping-javascript-using-python-97a29738353f
+
+## Asyncio for I/O Operations
+https://realpython.com/python-concurrency/
+https://realpython.com/async-io-python
+https://towardsdatascience.com/a-better-way-for-asynchronous-programming-asyncio-over-multi-threading-3457d82b3295
+https://towardsdatascience.com/asyncio-is-not-parallelism-70bfed470489
