@@ -14,6 +14,7 @@
 
 ## Webscaping
 https://towardsdatascience.com/data-science-skills-web-scraping-javascript-using-python-97a29738353f
+https://github.com/dwyl/repo-badges
 
 https://gist.github.com/PurpleBooth/109311bb0361f32d87a2
 
