@@ -15,6 +15,8 @@
 ## Webscaping
 https://towardsdatascience.com/data-science-skills-web-scraping-javascript-using-python-97a29738353f
 
+https://medium.com/better-programming/add-badges-to-a-github-repository-716d2988dc6a
+
 ## Asyncio for I/O Operations
 https://realpython.com/python-concurrency/
 https://realpython.com/async-io-python
