@@ -14,7 +14,3 @@ For this project, we are using the [PA-II](https://www2.purpleair.com/products/p
 We currently have 16 sensors on the University of Texas at Austin's campus. These sensors are provided with constant power from the emergency help poles they are installed on and are connected to UT's IoT network.
 
 ![sensor locations](https://github.com/intelligent-environments-lab/bleed-orange-measure-purple/blob/master/images/sensor_locations.png)
-
-## Python Script Description
-
-[pa_covid_runner.py](/pa_covid_runner.py): Looks at data for all 16 of UT's PurpleAir sensors for the time period from Mar 1 - Apr 8, and creates a     scatter plot of hourly averages. This code is not optimized and may take one or two minutes to execute.
