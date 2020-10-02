@@ -2,11 +2,6 @@
 
 In the semester of Fall 2019, a network of 16 PurpleAir sensors were deployed on the UT Austin campus as part of a trend of larger growing interest across the nation for low-cost air quality sensors. However, this network of air quality sensors not utilized very much, and so this project was created not only to process and analyze the data but to formulate, explore, and answer questions relating to the PurpleAir networks.
 
-## About PurpleAir
-
-PurpleAir is a company that created a low-cost air quality sensor that can be deploy en-masse. They have recently been growing in popularity as a result.
-
-
 ## Current Topics of Interest
 
 * Creating a model to correct PurpleAir data to better match data from regulatory air quality sensors such as those managed by TCEQ or the EPA. 
@@ -17,6 +12,11 @@ PurpleAir is a company that created a low-cost air quality sensor that can be de
 
 * Sensors may not be located far enough away from each other to pick up significant differences
 * Limited long-term data due to sensors being set up last year
+
+
+## About PurpleAir
+
+PurpleAir is a company that created a low-cost air quality sensor that can be deploy en-masse. They have recently been growing in popularity as a result.
 
 #### Advantages
 * Low-cost, less than $300 per sensor.
@@ -31,7 +31,6 @@ PurpleAir is a company that created a low-cost air quality sensor that can be de
 * Available for both indoor and outdoor use.
 * Some models carry two onboard sensors to allow for cross-validation of data.
 * Temperature and humidity sensor also included.
-
 
 #### Disadvantages
 * Sensors may not be as accurate as regulatory sensor with humidity causing values to read high.
